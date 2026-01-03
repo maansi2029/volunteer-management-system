@@ -1,0 +1,185 @@
+/* -------------------------------------------------------
+   GLOBAL ROOT VARIABLES — Hindu Color Palette (Option C)
+------------------------------------------------------- */
+:root {
+  --color-saffron: #ff9933;
+  --color-saffron-dark: #cc7a29;
+
+  --color-maroon: #7b1113;
+  --color-maroon-dark: #5c0c0e;
+
+  --color-paper: #fff7e6;
+  --color-border: #e0c9a9;
+
+  --color-text: #4b2e04;
+
+  --radius-sm: 6px;
+  --radius-lg: 14px;
+
+  --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  --font-sans: "Segoe UI", Arial, sans-serif;
+}
+
+/* -------------------------------------------------------
+   MAIN LAYOUT CONTAINER
+------------------------------------------------------- */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--color-paper);
+  font-family: var(--font-sans);
+  color: var(--color-text);
+}
+
+/* The area between header + footer */
+.content-wrapper {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Centered content layout for login, profile, etc */
+.page-center {
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+/* -------------------------------------------------------
+   CARD COMPONENT
+------------------------------------------------------- */
+.card {
+  background: var(--color-paper);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  padding: 24px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* -------------------------------------------------------
+   SHARED INPUT STYLES
+------------------------------------------------------- */
+.input-field {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  font-size: 14px;
+  background-color: white;
+  color: var(--color-text);
+  margin-bottom: 12px;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: var(--color-saffron);
+  box-shadow: 0 0 0 2px rgba(255, 153, 51, 0.25);
+}
+
+/* -------------------------------------------------------
+   BUTTON STYLES
+------------------------------------------------------- */
+button {
+  font-family: var(--font-sans);
+  cursor: pointer;
+}
+
+/* SAFFRON PRIMARY */
+.btn-primary {
+  background: linear-gradient(135deg, var(--color-saffron), var(--color-saffron-dark));
+  color: #4a2c12;
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-saffron-dark);
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(255, 153, 51, 0.35);
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--color-saffron-dark), var(--color-saffron));
+  transform: translateY(-1px);
+}
+
+/* ORANGE SECONDARY */
+.btn-secondary {
+  background-color: #ff6b1a;
+  color: white;
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #e05d16;
+  transform: translateY(-1px);
+}
+
+/* MAROON DANGER */
+.btn-danger {
+  background-color: var(--color-maroon);
+  color: white;
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-maroon-dark);
+  font-size: 15px;
+  font-weight: 600;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.btn-danger:hover {
+  background-color: var(--color-maroon-dark);
+  transform: translateY(-1px);
+}
+
+/* GHOST BUTTON */
+.btn-ghost {
+  background-color: var(--color-paper);
+  color: var(--color-maroon);
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.btn-ghost:hover {
+  background-color: #fff0da;
+  transform: translateY(-1px);
+}
+
+/* Dashboard button row */
+.dashboard-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+/* Text utility */
+.text-center {
+  text-align: center;
+}
+
+/* -------------------------------------------------------
+   RESPONSIVE ADJUSTMENTS
+------------------------------------------------------- */
+@media (max-width: 768px) {
+  .content-wrapper {
+    padding: 12px;
+  }
+
+  .page-center {
+    margin: 24px auto;
+  }
+
+  .card {
+    padding: 18px;
+  }
+}

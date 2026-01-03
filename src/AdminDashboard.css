@@ -1,0 +1,190 @@
+/* src/AdminDashboard.css */
+.admin-dashboard-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #7a0a00; /* your mandir maroon shade */
+  margin-bottom: 10px;
+}
+
+.admin-name-label {
+  font-size: 22px;
+  font-weight: 500;
+  color: #444;
+  margin-left: 10px;
+}
+
+.admin-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 20px 32px;
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont,
+    "Roboto", sans-serif;
+  color: #4a2a1a;
+}
+
+.admin-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #7b1113; /* temple maroon */
+}
+
+/* METRICS ROW */
+
+.metrics-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.metric-card {
+  background: #fff7eb;
+  border-radius: 10px;
+  padding: 12px 14px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  border-left: 4px solid #ff9100; /* saffron accent */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 80px; /* smaller than before */
+}
+
+.metric-label {
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  color: #5b3b22;
+}
+
+.metric-value {
+  font-size: 22px;
+  font-weight: 600;
+  color: #b12122;
+}
+
+/* SECTIONS */
+
+.admin-section {
+  margin-top: 18px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #7b1113;
+  margin: 0;
+}
+
+/* SEARCH INPUT */
+
+.search-input {
+  border-radius: 20px;
+  border: 1px solid #e0cbb0;
+  padding: 6px 12px;
+  font-size: 13px;
+  min-width: 220px;
+  outline: none;
+  background: #fffdf8;
+}
+
+.search-input:focus {
+  border-color: #ff9100;
+  box-shadow: 0 0 0 2px rgba(255, 145, 0, 0.15);
+}
+
+/* TABLE WRAPPERS */
+
+.admin-table-wrapper {
+  background: #fff7eb;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+.admin-table-scroll {
+  max-height: 260px; /* makes tables scrollable */
+  overflow-y: auto;
+}
+
+/* TABLE STYLES */
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.admin-table thead {
+  background: #ffe2b8;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #f1ddc7;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.admin-table th {
+  font-weight: 600;
+  color: #5b3b22;
+}
+
+.admin-table tbody tr:nth-child(even) {
+  background: #fffaf0;
+}
+
+.admin-table tbody tr:hover {
+  background: #ffeeda;
+}
+
+.table-empty {
+  text-align: center;
+  padding: 16px 8px;
+  color: #8a6a4b;
+}
+
+/* APPROVE BUTTON */
+
+.approve-btn {
+  padding: 4px 10px;
+  border-radius: 14px;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+  background: #ff9100;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.approve-btn:hover {
+  background: #e67600;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .metrics-row {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-dashboard {
+    padding: 12px 12px 24px;
+  }
+
+  .admin-table-scroll {
+    max-height: 220px;
+  }
+}

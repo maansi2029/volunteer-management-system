@@ -1,0 +1,115 @@
+/* Full-screen center wrapper */
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 120px);
+  background: #faf6ef;
+  padding: 40px;
+}
+
+/* Card */
+.login-card {
+  background: #fffaf2;
+  padding: 32px;
+  width: 360px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  border-top: 6px solid #b43822;
+}
+.login-success {
+  background: #e8ffe8;
+  color: #1a5e1a;
+  padding: 10px;
+  border-radius: 4px;
+  text-align: center;
+  margin-bottom: 12px;
+  border: 1px solid #9dd49d;
+}
+
+.login-link-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #7a0010;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+
+/* Title */
+.login-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #7a0e08;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Labels */
+.login-label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Inputs */
+.login-input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #d8c29c;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 14px;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px 0;
+  background: #c65128;
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background: #a13f1f;
+}
+
+/* Error message */
+.login-error {
+  background: #ffe2e2;
+  color: #b40202;
+  padding: 8px;
+  text-align: center;
+  border-radius: 6px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  border: 1px solid #ffbaba;
+}
+
+/* NEW: Signup + forgot links */
+.login-links {
+  margin-top: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.login-link {
+  color: #7a0e08;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}

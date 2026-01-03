@@ -1,0 +1,10 @@
+.mandir-footer {
+  margin-top: auto;
+  width: 100%;
+  padding: 10px 16px;
+  text-align: center;
+  background: linear-gradient(90deg, #4a0010, #7a0010);
+  color: #fffaef;
+  font-size: 13px;
+  border-top: 2px solid var(--color-gold);
+}

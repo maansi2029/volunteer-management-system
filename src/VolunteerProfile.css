@@ -1,0 +1,503 @@
+/* VolunteerProfile.css */
+
+:root {
+  --color-maroon: #7a0010;
+  --color-cream: #fffaf0;
+  --color-bg: #fbf6ea;
+  --color-border: #e0c9a9;
+  --color-saffron: #d97706;
+  --color-green: #2d6a4f;
+}
+
+/* container */
+.vp-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+  background: var(--color-bg);
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.vp-title {
+  margin: 0 0 18px 0;
+  font-size: 34px;
+  color: var(--color-maroon);
+  font-weight: 900;
+}
+
+/* section cards */
+.vp-section {
+  background: var(--color-cream);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+}
+
+.vp-section-title {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--color-maroon);
+}
+
+/* grid */
+.vp-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.vp-full {
+  grid-column: 1 / -1;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  color: #4b3a2a;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.vp-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: #ffffff;
+  box-sizing: border-box;
+  font-size: 14px;
+  outline: none;
+}
+
+.vp-input:focus {
+  border-color: #c99a63;
+  box-shadow: 0 0 0 3px rgba(201, 154, 99, 0.25);
+}
+
+/* buttons */
+.vp-primary {
+  margin-top: 14px;
+  background: var(--color-maroon);
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.vp-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.vp-secondary {
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  color: var(--color-maroon);
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.vp-secondary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.vp-link {
+  background: transparent;
+  border: none;
+  color: var(--color-maroon);
+  font-weight: 900;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* table */
+.vp-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.vp-table th,
+.vp-table td {
+  border-bottom: 1px solid var(--color-border);
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.vp-table th {
+  color: var(--color-maroon);
+  font-weight: 900;
+  background: rgba(224, 201, 169, 0.28);
+}
+
+.vp-status-approved {
+  background: var(--color-green);
+  color: #ffffff;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  display: inline-block;
+}
+
+.vp-status-pending {
+  background: var(--color-saffron);
+  color: #ffffff;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  display: inline-block;
+}
+
+/* ================================
+   Collapsible sections
+================================ */
+.vp-collapse {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--color-maroon);
+}
+
+.vp-collapse-icon {
+  font-size: 18px;
+  line-height: 1;
+  opacity: 0.85;
+}
+
+/* ================================
+   Year totals section
+================================ */
+.vp-year-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.vp-year-label {
+  margin: 0;
+}
+
+.vp-year-select {
+  max-width: 180px;
+}
+
+.vp-year-total {
+  font-size: 14px;
+  color: #4b3a2a;
+}
+
+.vp-year-table-wrap {
+  margin-top: 12px;
+  overflow-x: auto;
+}
+
+.vp-year-table th,
+.vp-year-table td {
+  white-space: nowrap;
+}
+
+.vp-hint {
+  margin: 10px 0 0 0;
+  color: #6b5a49;
+  font-size: 13px;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .vp-container {
+    padding: 14px;
+  }
+
+  .vp-title {
+    font-size: 28px;
+  }
+
+  .vp-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vp-section {
+    padding: 14px;
+  }
+
+  .vp-table th,
+  .vp-table td {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .vp-year-select {
+    max-width: 100%;
+  }
+}
+/* Collapsible section headers */
+.vp-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.vp-collapse-btn {
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: rgba(255, 255, 255, 0.75);
+  color: inherit;
+  border-radius: 10px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.vp-collapse-btn:hover {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.vp-yearly {
+  margin-top: 8px;
+}
+
+.vp-muted {
+  opacity: 0.8;
+  font-size: 0.95rem;
+}
+
+.vp-error {
+  background: rgba(255, 0, 0, 0.08);
+  border: 1px solid rgba(255, 0, 0, 0.18);
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+/* ================================
+   Submitted Hours – Alignment Fix
+================================ */
+
+/* Keep Status text vertically centered */
+.vp-table td:nth-child(6) {
+  vertical-align: middle;
+}
+
+/* Actions column alignment */
+.vp-table td:nth-child(7) {
+  vertical-align: middle;
+}
+
+/* Actions wrapper */
+.vp-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Maroon Download Certificate button */
+.vp-btn-download {
+  background: var(--color-maroon);
+  color: #ffffff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 800;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.vp-btn-download:hover {
+  opacity: 0.92;
+}
+/* ===============================
+   CERTIFICATE STYLING
+   =============================== */
+
+.cert-wrapper {
+  width: 1100px;
+  height: 780px;
+  background: #fdf3dc;
+  font-family: "Georgia", serif;
+}
+
+.cert-border {
+  border: 10px solid #8b0000;
+  border-radius: 18px;
+  height: 100%;
+  padding: 14px;
+}
+
+.cert-inner {
+  border: 3px solid #8b0000;
+  border-radius: 14px;
+  height: 100%;
+  padding: 40px 60px;
+  position: relative;
+}
+
+/* HEADER */
+.cert-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+/*.cert-logo {
+   width: 300px;          
+  height: auto;
+  margin-right: auto; 
+}*/
+
+.cert-title-block {
+  flex: 1;
+  text-align: center;
+}
+
+.cert-header-text h1 {
+  color: #8b0000;
+  font-size: 34px;
+  margin: 0;
+  text-align: center;
+}
+
+.cert-header-text h2 {
+  color: #c68b00;
+  font-size: 20px;
+  margin: 6px 0 0;
+  text-align: center;
+}
+
+/* BODY */
+.cert-body {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.cert-line {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.cert-name {
+  font-size: 34px;
+  color: #8b0000;
+  margin: 18px 0;
+}
+
+.cert-org {
+  font-size: 18px;
+  margin-top: 6px;
+}
+
+.cert-hours {
+  margin-top: 30px;
+  font-size: 18px;
+}
+
+.cert-hours-value {
+  color: #0a6b3a;
+  font-weight: bold;
+}
+
+.cert-date,
+.cert-id {
+  margin-top: 8px;
+  font-size: 16px;
+}
+
+/* SIGNATURES */
+.cert-signatures {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+  padding: 0 60px;
+}
+
+.cert-sign-name {
+  font-weight: bold;
+  
+}
+
+.cert-italic {
+  font-style: italic;
+}
+
+
+.cert-sign-title {
+  font-size: 14px;
+}
+
+
+/* Bottom logo container */
+.cert-bottom-logo-wrapper {
+  position: absolute;
+  bottom: 70px;             /* adjust vertical placement */
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  z-index: 2;
+}
+
+/* Logo itself */
+.cert-bottom-logo {
+  width: 300px;             /* bigger logo */
+  height: auto;
+  opacity: 0.95;
+}
+/* FOOTER */
+.cert-footer {
+  position: absolute;
+  bottom: 24px;
+  width: 100%;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* OM WATERMARK */
+.cert-om-watermark {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 260px;
+  font-family: "Georgia", serif;
+  color: #8b0000;
+  opacity: 0.06;
+
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+/* Ensure layering works */
+.cert-inner {
+  position: relative;
+}
+
+.cert-inner > * {
+  position: relative;
+  z-index: 2;
+}
